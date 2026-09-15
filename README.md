@@ -10,6 +10,8 @@
 
 [AI Coding Team für Claude Code](https://github.com/MaikPeters1511/AI-Team)
 
+[Audio Transcription mit Whisper.NET](https://github.com/MaikPeters1511/AudioTranscription)
+
 ## Über meine Arbeit
 
 Ich bin ein Softwareentwickler mit 1,5 Jahren Erfahrung. In meiner Freizeit sowie Umschulung habe ich an einer Vielzahl von Projekten gearbeitet.
