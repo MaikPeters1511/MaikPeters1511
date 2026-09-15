@@ -10,7 +10,7 @@
 
 [AI Coding Team für Claude Code](https://github.com/MaikPeters1511/AI-Team)
 
-[Audio Transcription mit Whisper.NET](https://github.com/MaikPeters1511/AudioTranscription)
+[Audio Transcription mit Whisper.NET und Ollama](https://github.com/MaikPeters1511/AudioTranscription)
 
 ## Über meine Arbeit
 
