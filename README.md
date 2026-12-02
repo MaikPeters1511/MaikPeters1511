@@ -1,9 +1,9 @@
 ## Über mich
 
 - Name: Maiki
-- Alter: 48
+- Alter: 49
 - Wohnort: Berlin, Deutschland
-- Lieblingsprogrammiersprache: C#
+- Lieblingsprogrammiersprache: C#, Angular, Maui
 
 ## Aktuell arbeite ich an
 [Verapass](https://github.com/MaikPeters1511/VeraPass) : Aktuelles Projekt in Works
