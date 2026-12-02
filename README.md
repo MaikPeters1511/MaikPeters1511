@@ -33,6 +33,5 @@ Ich bin immer auf der Suche nach neuen Herausforderungen und Möglichkeiten, mei
 ## Meine Projekte
 
 - [[SimpleMVVMApp]](https://github.com/MaikPeters1511/SimpleMvvmApp): Ein Desktop-Programm mit MVVM Pattern
-- [Verapass](https://github.com/MaikPeters1511/VeraPass) : Aktuelles Projekt
-- [AI Coding Team für Claude Code](https://github.com/MaikPeters1511/AI-Team)
+
 
