@@ -12,6 +12,7 @@
 
 [Audio Transcription mit Whisper.NET und Ollama](https://github.com/MaikPeters1511/AudioTranscription)
 
+[Task-Manager für macOS von Windows 11 insperiert](https://github.com/MaikPeters1511/Task_Manager)
 ## Über meine Arbeit
 
 Ich bin ein Softwareentwickler mit 1,5 Jahren Erfahrung. In meiner Freizeit sowie Umschulung habe ich an einer Vielzahl von Projekten gearbeitet.
